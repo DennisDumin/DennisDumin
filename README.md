@@ -17,9 +17,9 @@ I'm currently looking for my first professional role in software development.
 
 | Project | Description |
 | --- | --- |
-| Video Platform | Video streaming application |
-| Freelancer Platform | Django backend |
-| [Join](https://github.com/DennisDumin/join) | Team-built Kanban task manager |
+| [Videoflix](https://videoflix.dennis-dumin.net/) | Video streaming application |
+| [KanMind](https://kanmind.dennis-dumin.net/) | Kanban-based task management application with Django REST API |
+| [DABubble](https://dabubble.dennis-dumin.net/) | Real-time messaging platform with channels, direct messages and threaded conversations |
 | [El Pollo Loco](https://github.com/DennisDumin/el-pollo-loco) | Object-oriented JavaScript game |
 | [Portfolio](https://www.dennis-dumin.net/) | Selected projects and live demos |
 
